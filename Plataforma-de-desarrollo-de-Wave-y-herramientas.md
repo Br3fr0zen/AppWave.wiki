@@ -8,4 +8,10 @@ Está disponible para las plataformas Microsoft Windows, Mac OS X y GNU/Linux.
 ¿Más información de Parse? 
 * [Parse](https://en.wikipedia.org/wiki/Parse_(company))
 
+
+**Iconion**: Para el desarrollo de los iconos de la aplicación.
+
+**Inkscape**: Para todo el desarrollo del logo y las pantallas.
+
+
 </p>
