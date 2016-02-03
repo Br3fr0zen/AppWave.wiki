@@ -2,25 +2,25 @@ En este espacio se verá de una forma general como va el desarrollo de la aplica
 
 Teniendo en cuenta el tiempo empleado en el proyecto, la parte funcional que se ha desarrollado en esta app es la siguiente:
 
-Pantalla Logueo
-Pantalla Registro
-Personalización de las pantallas de login y signup
-Elección de nombre, diseño de logo y elección de paleta de colores e iconos
-Instalación de SDK Parse
-Comprobación campos ventana registro
-Comprobación campos ventana logueo
-Registro de nuevos usuarios mediante Parse
-Loquearse en la aplicación mediante Parse
-Personalización del ActionBar/ToolBar
-Se ha añadido un menú con la opción cerrar sesión
-Se ha añadido un indicador de progreso
-Se han añadido iconos a las pestañas Inbox/Friends
-Creación del fragmento mostrar amigos
-Creación de consulta para obtener usuarios de Parse y mostrarlos
-Selección de amigos de la lista y guardar las relaciones en Parse
-Eliminar amigos de Parse
-Personalización de la lista de amigos
-Se ha añadido un botón de cámara en el Action Bar
+* Pantalla Logueo
+* Pantalla Registro
+* Personalización de las pantallas de login y signup
+* Elección de nombre, diseño de logo y elección de paleta de colores e iconos
+* Instalación de SDK Parse
+* Comprobación campos ventana registro
+* Comprobación campos ventana logueo
+* Registro de nuevos usuarios mediante Parse
+* Loquearse en la aplicación mediante Parse
+* Personalización del ActionBar/ToolBar
+* Se ha añadido un menú con la opción cerrar sesión
+* Se ha añadido un indicador de progreso
+* Se han añadido iconos a las pestañas Inbox/Friends
+* Creación del fragmento mostrar amigos
+* Creación de consulta para obtener usuarios de Parse y mostrarlos
+* Selección de amigos de la lista y guardar las relaciones en Parse
+* Eliminar amigos de Parse
+* Personalización de la lista de amigos
+* Se ha añadido un botón de cámara en el Action Bar
 
 
 **Mecanismo de recopilación de información sobre la creación de aplicaciones móviles y diseño**
