@@ -24,12 +24,26 @@ Teniendo en cuenta el tiempo empleado en el proyecto, la parte funcional que se 
 
 Ahora mostraremos partes interesantes de nuestro código:
 
+* Animación botón
+<p><img src="https://cloud.githubusercontent.com/assets/12414265/12797068/7653bad4-cac2-11e5-949e-20e15cb23775.PNG"></p>
 
+* Transición de pantalla a Main (por ejemplo)
+<p><img src="https://cloud.githubusercontent.com/assets/12414265/12797072/78c853ce-cac2-11e5-80df-85dabfd64712.PNG"></p>
 
+* Transición de pantalla de login a sign up
+<p><img src="https://cloud.githubusercontent.com/assets/12414265/12797074/7b312b2c-cac2-11e5-8258-302f201c91df.PNG"></p>
 
+* Esta es una actividad que contiene un fragmento que muestra los amigos en la aplicación
+<p><img src="https://cloud.githubusercontent.com/assets/12414265/12797065/7395c58a-cac2-11e5-92c2-d2547bb9a813.PNG"></p>
 
+* En el método on resume tenemos la carga de los usuarios que pueden ser añadidos como amigos en la aplicación, de este modo es actualizable en caso de que se registren nuevos usuarios no tendremos que salir de la app para que se actualice la lista. Carga la lista de usuarios desde parse y crea las relaciones entre amigos.
+<p><img src="https://cloud.githubusercontent.com/assets/12414265/12797060/70ea010c-cac2-11e5-9721-30989f58243a.PNG"></p>
 
+* Para cambiar la letra de nuestra app:
+-> http://www.fontfabric.com/
 
+Luego creamos la carpeta "assets" dentro de "main" y colocamos los ttf/otf de las fuentes y finalmente en el JAVA creamos los objetos y aplicamos la fuente:
+<p><img src="https://cloud.githubusercontent.com/assets/12414265/12797029/5636573e-cac2-11e5-956d-595dfbba1de9.PNG"></p>
 
 
 Para verlo más a fondo os dejo el enlace al código de Wave:
@@ -48,6 +62,7 @@ Para verlo más a fondo os dejo el enlace al código de Wave:
 * [Mobile Patterns](http://www.mobile-patterns.com/)
 * [Supporting multiple screens and more detailed info](http://developer.android.com/intl/es/guide/practices/screens_support.html)
 * [Customize controls > buttons with selectors](http://developer.android.com/intl/es/guide/topics/ui/controls/button.html)
+* [Iconion](http://iconion.com/es/)
 
 
 **Metodología Scrum**
