@@ -1,1 +1,1 @@
-1
+Algunos links que se fueron mencionando y pueden ser útiles en el desarrollo
