@@ -1,4 +1,8 @@
-# **<P ALIGN=center>Wave: It's never late to say Hello!**
+# **<P ALIGN=center>Wave**
+
+<p><img src="https://cloud.githubusercontent.com/assets/12414265/12796987/14e16d5a-cac2-11e5-92d7-08a00ecbce5a.png"></p>
+
+# **<P ALIGN=center>It's never late to say Hello!**
 
  <p align="justify">Esta es la wiki de Wave, un espacio colaborativo y en construcción permanente en la que seguimos recopilando ideas, mejorando la app, intentando utilizar recursos útiles y aprender otras nociones en cuanto a aplicaciones android.
 
