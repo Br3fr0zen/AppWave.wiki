@@ -1,2 +1,9 @@
-### Wave: It's never late to say hello!
+# **<P ALIGN=center>Wave: It's never late to say Hello!**
 
+Esta es la wiki de Wave, un espacio colaborativo y en construcción permanente en la que seguimos recopilando ideas, mejorando la app, recursos útiles y otras nociones en cuanto a aplicaciones android.
+
+**Colaboradores**
+
+**Documentación**
+
+**Ideas y sugerencias**
