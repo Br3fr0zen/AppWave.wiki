@@ -10,8 +10,11 @@ Está disponible para las plataformas Microsoft Windows, Mac OS X y GNU/Linux.
 
 
 **Iconion**: Para el desarrollo de los iconos de la aplicación.
+¿Más información de Iconion? 
+* [Iconion](http://iconion.com/es/)
 
 **Inkscape**: Para todo el desarrollo del logo y las pantallas.
-
+¿Más información de Inkscape? 
+* [Inkscape](https://inkscape.org/es/)
 
 </p>
