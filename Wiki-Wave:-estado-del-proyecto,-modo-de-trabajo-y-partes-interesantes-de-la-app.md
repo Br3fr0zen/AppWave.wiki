@@ -39,8 +39,8 @@ Ahora mostraremos partes interesantes de nuestro código:
 * En el método on resume tenemos la carga de los usuarios que pueden ser añadidos como amigos en la aplicación, de este modo es actualizable en caso de que se registren nuevos usuarios no tendremos que salir de la app para que se actualice la lista. Carga la lista de usuarios desde parse y crea las relaciones entre amigos.
 <p><img src="https://cloud.githubusercontent.com/assets/12414265/12797060/70ea010c-cac2-11e5-9721-30989f58243a.PNG"></p>
 
-* Para cambiar la letra de nuestra app:
-* * http://www.fontfabric.com/
+Para cambiar la letra de nuestra app:
+* http://www.fontfabric.com/
 
 Luego creamos la carpeta "assets" dentro de "main" y colocamos los ttf/otf de las fuentes y finalmente en el JAVA creamos los objetos y aplicamos la fuente:
 <p><img src="https://cloud.githubusercontent.com/assets/12414265/12797029/5636573e-cac2-11e5-956d-595dfbba1de9.PNG"></p>
