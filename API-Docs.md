@@ -1,4 +1,4 @@
-Esta app es una red social en la cual se permite además de otras cosas enviar fotos y vídeos a amigos durante un tiempo limitado.
+ <p align="justify">Esta app es una red social en la cual se permite además de otras cosas enviar fotos y vídeos a amigos durante un tiempo limitado.
 
 Tendremos una ventana de carga (por si la red va un poco mal en ese momento:
 
@@ -26,5 +26,5 @@ Usaremos fragmentos y pestañas, la cámara de fotos y conectarnos en nuestro ca
 
 <p><img src="https://cloud.githubusercontent.com/assets/12414265/12797054/6d64f9ce-cac2-11e5-98ee-94c6b147ca68.png"></p>
 
-
+</p>
 
