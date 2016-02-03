@@ -1,4 +1,4 @@
-En este espacio se verá de una forma general como va el desarrollo de la aplicación Wave.
+ <p align="justify">En este espacio se verá de una forma general como va el desarrollo de la aplicación Wave.
 
 Teniendo en cuenta el tiempo empleado en el proyecto, la parte funcional que se ha desarrollado en esta app es la siguiente:
 
@@ -22,6 +22,19 @@ Teniendo en cuenta el tiempo empleado en el proyecto, la parte funcional que se 
 * Personalización de la lista de amigos
 * Se ha añadido un botón de cámara en el Action Bar
 
+Ahora mostraremos partes interesantes de nuestro código:
+
+
+
+
+
+
+
+
+
+Para verlo más a fondo os dejo el enlace al código de Wave:
+* https://github.com/Br3fr0zen/AppWave
+
 
 **Mecanismo de recopilación de información sobre la creación de aplicaciones móviles y diseño**
 
@@ -43,3 +56,5 @@ En cuanto a la metodología seguida estamos utilizando [Waffle](https://waffle.i
 
 <p><img src="https://cloud.githubusercontent.com/assets/12414265/12800182/8088f7ba-cad3-11e5-8e27-4125b450cfb8.PNG"></p>
 
+
+</p>
