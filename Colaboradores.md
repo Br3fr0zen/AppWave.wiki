@@ -41,7 +41,7 @@ Esta página lleva la lista de gente que de alguna u otra manera contribuye al d
 * Ernesto Ramiro
 
 
-**Mascotas**
+**Mascota**
 * Manolete (el hámster de Enrique) que trabaja con el codo con codo en su casa
 
 
