@@ -42,7 +42,7 @@ Esta página lleva la lista de gente que de alguna u otra manera contribuye al d
 
 
 **Mascota**
-* Manolete (el hámster de Enrique) que trabaja con él, codo con codo en su casa
+* Manolete (el hámster de Enrique) que trabaja con él, codo con codo, en su casa
 
 
 
