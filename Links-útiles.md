@@ -1,1 +1,15 @@
-Algunos links que se fueron mencionando y pueden ser útiles en el desarrollo
+Algunos links que se fueron mencionando y pueden ser útiles en el desarrollo:
+
+* [Inkscape](https://inkscape.org/es/)
+* [Letras]( http://www.fontfabric.com/)
+* [Progress Bar](https://github.com/wasabeef/awesome-android-ui/blob/master/pages/Progress.md)
+* [Colores](http://www.w3schools.com/colors/colors_picker.asp)
+* [Around Icons](https://www.google.com/design/spec/style/icons.html)
+* [Platform versions and densities](http://developer.android.com/intl/es/about/dashboards/index.html)
+* [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html)
+* [ActionBar and ToolBar](http://www.sgoliver.net/blog/actionbar-appbar-toolbars-en-android-i/)
+* [Material Palette](http://www.materialpalette.com/)
+* [Mobile Patterns](http://www.mobile-patterns.com/)
+* [Supporting multiple screens and more detailed info](http://developer.android.com/intl/es/guide/practices/screens_support.html)
+* [Customize controls > buttons with selectors](http://developer.android.com/intl/es/guide/topics/ui/controls/button.html)
+* [Iconion](http://iconion.com/es/)
