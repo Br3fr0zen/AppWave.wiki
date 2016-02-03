@@ -18,11 +18,13 @@ Y finalmente veremos un buzón con imágenes y fotos de nuestros amig@s en un ta
 
 <p><img src="https://cloud.githubusercontent.com/assets/12414265/12797047/6867b484-cac2-11e5-971c-616b916dcece.png"></p>
 
+Se pueden añadir nuevos amigos, realizar fotos y vídeos para compartir con ellos durante un tiempo limitado.
+
+Usaremos fragmentos y pestañas, la cámara de fotos y conectarnos en nuestro caso al servidor parse.com.
+
 <p><img src="https://cloud.githubusercontent.com/assets/12414265/12797051/6b430c3a-cac2-11e5-9525-c83f375a4f22.png"></p>
 
 <p><img src="https://cloud.githubusercontent.com/assets/12414265/12797054/6d64f9ce-cac2-11e5-98ee-94c6b147ca68.png"></p>
 
 
-Se pueden añadir nuevos amigos, realizar fotos y vídeos para compartir con ellos durante un tiempo limitado.
 
-Usaremos fragmentos y pestañas, la cámara de fotos y conectarnos en nuestro caso al servidor parse.com.
