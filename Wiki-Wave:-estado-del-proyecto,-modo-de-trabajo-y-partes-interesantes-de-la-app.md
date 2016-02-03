@@ -25,22 +25,21 @@ Se ha añadido un botón de cámara en el Action Bar
 
 **Mecanismo de recopilación de información sobre la creación de aplicaciones móviles y diseño**
 
-[Progress Bar](https://github.com/wasabeef/awesome-android-ui/blob/master/pages/Progress.md)
-[Colores](http://www.w3schools.com/colors/colors_picker.asp)
-[Around Icons](https://www.google.com/design/spec/style/icons.html)
-[Platform versions and densities](http://developer.android.com/intl/es/about/dashboards/index.html)
-[Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html)
-[ActionBar and ToolBar](http://www.sgoliver.net/blog/actionbar-appbar-toolbars-en-android-i/)
-[Material Palette](http://www.materialpalette.com/)
-[Mobile Patterns](http://www.mobile-patterns.com/)
-[Supporting multiple screens and more detailed info](http://developer.android.com/intl/es/guide/practices/screens_support.html)
-[Customize controls > buttons with selectors](http://developer.android.com/intl/es/guide/topics/ui/controls/button.html)
+* [Progress Bar](https://github.com/wasabeef/awesome-android-ui/blob/master/pages/Progress.md)
+* [Colores](http://www.w3schools.com/colors/colors_picker.asp)
+* [Around Icons](https://www.google.com/design/spec/style/icons.html)
+* [Platform versions and densities](http://developer.android.com/intl/es/about/dashboards/index.html)
+* [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html)
+* [ActionBar and ToolBar](http://www.sgoliver.net/blog/actionbar-appbar-toolbars-en-android-i/)
+* [Material Palette](http://www.materialpalette.com/)
+* [Mobile Patterns](http://www.mobile-patterns.com/)
+* [Supporting multiple screens and more detailed info](http://developer.android.com/intl/es/guide/practices/screens_support.html)
+* [Customize controls > buttons with selectors](http://developer.android.com/intl/es/guide/topics/ui/controls/button.html)
 
 
 **Metodología Scrum**
 
 En cuanto a la metodología seguida estamos utilizando [Waffle](https://waffle.io/Br3fr0zen/AppWave) alternándolo con el [Pair programming](https://es.wikipedia.org/wiki/Programaci%C3%B3n_en_pareja)
 
-<p><img src="
-https://cloud.githubusercontent.com/assets/12414265/12800182/8088f7ba-cad3-11e5-8e27-4125b450cfb8.PNG"></p>
+<p><img src="https://cloud.githubusercontent.com/assets/12414265/12800182/8088f7ba-cad3-11e5-8e27-4125b450cfb8.PNG"></p>
 
