@@ -1,4 +1,5 @@
- <p align="justify">**Wave**: Las aplicación móbil de Preciosa será desarrolladas inicialmente con PhoneGap, un entorno de desarrollo multiplataforma que permite realizar un único desarrollo basado en lenguajes comunes como CCS3, Java Script y HTML5, siendo fácilmente exportable a todas las plataformas más populares de celualares de la actualidad (Android, Windows Mobile, Blackberry ,Symbian, IOS). 
+ <p align="justify">**Wave**: Las aplicación "Wave" está siendo desarrollada con Android Studio, un entorno de desarrollo integrado para la plataforma Android. Está basado en el software IntelliJ IDEA de JetBrains, y es publicado de forma gratuita a través de la Licencia Apache 2.0. 
+Está disponible para las plataformas Microsoft Windows, Mac OS X y GNU/Linux.
 ¿Más información de Android Studio? 
 * [Android Studio](https://en.wikipedia.org/wiki/Android_Studio)
 
