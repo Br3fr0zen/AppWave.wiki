@@ -6,11 +6,11 @@
 * Listado de los colaboradores en el proyecto de Wave
 
 **Documentación**
-API FAQ
-API Docs
-Plataforma de desarrollo de Wave y herramientas
-Estado del proyecto, modo de trabajo y partes interesantes de la app
-Links útiles
+* API Docs
+* API FAQ
+* Plataforma de desarrollo de Wave y herramientas
+* Estado del proyecto, modo de trabajo y partes interesantes de la app
+* Links útiles
 
 **Ideas y sugerencias**
 * Ideas, propuestas, sugerencias e inconvenientes posibles
