@@ -55,7 +55,7 @@ Para el logo y los fondos de pantalla además se añadieron los siguientes mante
 * nube: #ffe5f2ff
 * cielo: #ffe7cc5d
 
-Para verlo más a fondo os dejo el enlace al código de Wave:
+Para ver más a fondo el código os dejamos el enlace al código de Wave:
 * https://github.com/Br3fr0zen/AppWave
 
 
