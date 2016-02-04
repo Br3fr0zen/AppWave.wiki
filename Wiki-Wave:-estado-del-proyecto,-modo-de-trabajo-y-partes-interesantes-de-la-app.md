@@ -45,6 +45,15 @@ Para cambiar la letra de nuestra app:
 Luego creamos la carpeta "assets" dentro de "main" y colocamos los ttf/otf de las fuentes y finalmente en el JAVA creamos los objetos y aplicamos la fuente:
 <p><img src="https://cloud.githubusercontent.com/assets/12414265/12797029/5636573e-cac2-11e5-956d-595dfbba1de9.PNG"></p>
 
+Los colores elegidos para este proyecto son:
+* azul: #00bbff
+* rosa: ff80c0ff
+
+Para el logo y los fondos de pantalla además se añadieron los siguientes manteniendo la consistencia de los colores principales:
+* azul intermedio: #0099ccff
+* azul oscuro:  #004d66ff
+* nube: #ffe5f2ff
+* cielo: #ffe7cc5d
 
 Para verlo más a fondo os dejo el enlace al código de Wave:
 * https://github.com/Br3fr0zen/AppWave
