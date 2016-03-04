@@ -74,9 +74,15 @@ Para el logo y los fondos de pantalla además se añadieron los siguientes mante
 * nube: #ffe5f2ff
 * cielo: #ffe7cc5d
 
+En lo referido a enviar mensajes, fotos y vídeos se hace mediante parse.
+
+Para los contactos cambiamos el ListView que pusimos de inicio y lo convertimos a GridView sincronizándolo con Gravatar:
+* https://github.com/Br3fr0zen/AppWave/blob/master/app/src/main/java/com/javierbravo/yep/MD5Util.java
+
 Para ver más a fondo el código os dejamos el enlace al código de Wave:
 * https://github.com/Br3fr0zen/AppWave
 
+Por último también se le ha añdido el idioma español y la versión para tablets.
 
 **Mecanismo de recopilación de información sobre la creación de aplicaciones móviles y diseño**
 
