@@ -21,6 +21,25 @@ Teniendo en cuenta el tiempo empleado en el proyecto, la parte funcional que se 
 * Eliminar amigos de Parse
 * Personalización de la lista de amigos
 * Se ha añadido un botón de cámara en el Action Bar
+* Personalizar fragmentos de Action Bar Tabs (with ViewPager)
+* Fragmento mostrar mensajes
+* Personalizar GridView Amigos
+* Sincronizar con Gravatar
+* Crear una ventana de diálogo con las opciones
+* Realizar fotos mediante intents
+* Guardar fotos en el móvil
+* Realizar vídeos mediante intents
+* Seleccionar imágenes del móvil
+* Seleccionar vídeos del móvil
+* Enviar mensajes de texto sin destruir
+* Guardar en Parse offline o Sqlite los mensajes
+* Seleccionar destinatarios de una foto, vídeo o mensaje
+* Añadir un botón enviar
+* Crear mensaje de Parse
+* Añadir información al mensaje de Parse
+* Enviar el mensaje a Parse
+* Obtener mensajes de nuestro amigos
+* Personalizar ListView del Inbox
 
 Ahora mostraremos partes interesantes de nuestro código:
 
