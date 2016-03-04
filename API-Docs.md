@@ -14,17 +14,17 @@ Una ventana de sign up:
 
 Y finalmente veremos un buzón con imágenes y fotos de nuestros amig@s en un tab y en el otro tab la lista de amigos, a parte esta pantalla tendrá un menú para poder interaccionar con las distintas acciones que contenga (aún en desarrollo):
 
-<p><img src="https://cloud.githubusercontent.com/assets/12414265/12797045/65c4ca32-cac2-11e5-92cd-19c79829ab08.png"></p>
+<p><img src="https://cloud.githubusercontent.com/assets/12414265/13528996/edb7d6be-e219-11e5-9794-90b339c96fff.png"></p>
 
-<p><img src="https://cloud.githubusercontent.com/assets/12414265/12797047/6867b484-cac2-11e5-971c-616b916dcece.png"></p>
+<p><img src="https://cloud.githubusercontent.com/assets/12414265/13529003/f2412ad2-e219-11e5-963f-9ff6cd51fdb5.png"></p>
 
 Se pueden añadir nuevos amigos, realizar fotos y vídeos para compartir con ellos durante un tiempo limitado.
 
 Usaremos fragmentos y pestañas, la cámara de fotos y conectarnos en nuestro caso al servidor parse.com.
 
-<p><img src="https://cloud.githubusercontent.com/assets/12414265/12797051/6b430c3a-cac2-11e5-9525-c83f375a4f22.png"></p>
+<p><img src="https://cloud.githubusercontent.com/assets/12414265/13528992/eae75c7a-e219-11e5-9848-1ff3a77660f9.png"></p>
 
-<p><img src="https://cloud.githubusercontent.com/assets/12414265/12797054/6d64f9ce-cac2-11e5-98ee-94c6b147ca68.png"></p>
+<p><img src="https://cloud.githubusercontent.com/assets/12414265/13529001/efcdd11a-e219-11e5-8fed-1bbc149ddbc1.png"></p>
 
 </p>
 
