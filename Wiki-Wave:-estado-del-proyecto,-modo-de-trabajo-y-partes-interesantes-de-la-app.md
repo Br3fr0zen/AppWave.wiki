@@ -21,7 +21,7 @@ Teniendo en cuenta el tiempo empleado en el proyecto, la parte funcional que se 
 * Eliminar amigos de Parse
 * Personalización de la lista de amigos
 * Se ha añadido un botón de cámara en el Action Bar
-* Personalizar fragmentos de Action Bar Tabs (with ViewPager)
+* Personalizar fragmentos de Action Bar Tabs
 * Fragmento mostrar mensajes
 * Personalizar GridView Amigos
 * Sincronizar con Gravatar
