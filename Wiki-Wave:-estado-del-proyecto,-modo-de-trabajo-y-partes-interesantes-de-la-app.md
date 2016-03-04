@@ -103,7 +103,7 @@ Por último también se le ha añdido el idioma español y la versión para tabl
 
 En cuanto a la metodología seguida estamos utilizando [Waffle](https://waffle.io/Br3fr0zen/AppWave) alternándolo con el [Pair programming](https://es.wikipedia.org/wiki/Programaci%C3%B3n_en_pareja)
 
-<p><img src="https://cloud.githubusercontent.com/assets/12414265/12800182/8088f7ba-cad3-11e5-8e27-4125b450cfb8.PNG"></p>
+<p><img src="https://cloud.githubusercontent.com/assets/12414265/13531168/6f0ca6d0-e225-11e5-9b56-ad807773ccc6.PNG"></p>
 
 
 </p>
